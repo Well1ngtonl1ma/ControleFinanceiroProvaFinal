@@ -113,7 +113,7 @@ Plugins do Gradle:
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/Well1ngtonl1ma/ControleFinanceiro.git
+git clone https://github.com/Well1ngtonl1ma/ControleFinanceiroProvaFinal.git
 ```
 
 Também dá para baixar pelo GitHub em **Code > Download ZIP** e descompactar.
@@ -122,7 +122,7 @@ Também dá para baixar pelo GitHub em **Code > Download ZIP** e descompactar.
 
 1. Abra o Android Studio.
 2. Clique em **File > Open** (ou **Open** na tela inicial).
-3. Selecione a pasta `ControleFinanceiro` (a pasta que contém o arquivo `settings.gradle.kts`) e clique em **OK**.
+3. Selecione a pasta `ControleFinanceiroProvaFinal` (a pasta que contém o arquivo `settings.gradle.kts`) e clique em **OK**.
 4. Se aparecer a pergunta "Trust Gradle Project?", clique em **Trust Project**.
 
 ### 3. Conferir o Gradle JDK
@@ -142,6 +142,14 @@ Se a opção jbr-21 não aparecer, escolha **Download JDK...** e baixe a versão
 1. Clique em **File > Sync Project with Gradle Files** (ou no ícone do elefante no canto superior direito).
 2. Aguarde o fim do Sync na barra inferior. Na primeira vez pode demorar alguns minutos, porque o Gradle 9.5.0 e as bibliotecas são baixados.
 3. Se o Android Studio avisar que falta o **Android SDK Platform 37**, clique no link de instalação que aparece na mensagem de erro, ou instale por **Tools > SDK Manager > SDK Platforms** marcando **Android 37** e clicando em **Apply**. Depois rode o Sync de novo.
+
+Se aparecer o erro **"SDK location not found"**, o Android Studio não encontrou o Android SDK. Para resolver:
+
+1. Abra **File > Project Structure > SDK Location**.
+2. Em **Android SDK location**, informe a pasta do SDK (no Windows normalmente é `C:\Users\<seu usuário>\AppData\Local\Android\Sdk`; o caminho certo aparece em **Tools > SDK Manager**).
+3. Clique em **Apply > OK** e faça o Sync de novo.
+
+O arquivo `local.properties`, onde esse caminho fica salvo, não vai para o repositório porque muda de um computador para outro.
 
 ### 5. Criar um emulador (se ainda não tiver)
 
